@@ -1,0 +1,8 @@
+# Direct runtime dependencies from application imports; not a version lock.
+Flask
+Flask-Cors
+Pillow
+pandas
+openpyxl
+xlrd
+reportlab
